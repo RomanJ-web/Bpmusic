@@ -5,20 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BPMusic - Inicio </title>
     <link rel="stylesheet" href="./assets/css/style.css"> 
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
 
     
     <header>
         
-        <h1>Hola Ravers</h1>
-        <h1>Noticias.</h1> 
-        <h1>Los fanáticos les pagaron a los artistas 1,82 mil millones de dólares mediante BPMusic y, solamente ayer, compraron 78.540 discos.</h1>
-        <button id="login">Conectar con Spotify</button>
+        <div class="main-baner">
+            <h1>BPMusic</h1>
+        </div>
+
+           <nav class="main-menu">
+            <ul>
+                <li>
+                    <a href="#blog"> perfil  </a>
+                </li>
+                <li>
+                    <a href="#perfil"> blog </a>
+                </li>
+                <li>
+                    <a href="#proyectos"> Proyectos </a>
+                </li>
+            </ul>
+        </nav>
+        
+        
+
     </header>
+
+    <main class="contenedor">
  
+        <article>Noticias</article>
+        
 
+        <div class="carrusel">
+            <button class="flecha" id="anterior" aria-label="Anterior">‹</button>
 
+            <div class="noticias">
+            <div class="noticia activa">
+                <h3>Los fanáticos les pagaron a los artistas 1,82 mil millones de dólares mediante BPMusic y, solamente ayer, compraron 78.540 discos.</h3>
+            </div>
+            <div class="noticia">
+                <h3>Los fanáticos les pagaron a los artistas 1,82 mil millones de dólares mediante BPMusic y, solamente ayer, compraron 78.540 discos.</h3>
+            </div>
+            <div class="noticia">
+                <h3>TLos fanáticos les pagaron a los artistas 1,82 mil millones de dólares mediante BPMusic y, solamente ayer, compraron 78.540 discos.</h3>
+            </div>
+            </div>
+
+            <button class="flecha" id="siguiente" aria-label="Siguiente">›</button>
+        </div>
+        </article>
+        
+    
 <section>
   <h2>Canciones Nuevas</h2>
   <div id="lista-canciones" class="lista-canciones"></div>
@@ -32,6 +72,7 @@
         <article></article>
         <nav></nav>
         <aside></aside>
+        
 
         <section> <h2>Listas</h2>
         <p>Esta seccion esta destinada  a la creacion de listas de musica nueva y de mi interes</p></section>
@@ -55,14 +96,15 @@
        
         <section><h2>Mis intereses </h2>
         <a href="http://bandcamp.com/" target="_blank" rel="noopener noreferrer">Bandcamp </a>
-        <a href="http://beatport.com/es" target="_blank" rel="noopener noreferrer">Beatport</a></section>
-        
+        <a href="http://beatport.com/es" target="_blank" rel="noopener noreferrer">Beatport</a>
+        <a href="https://open.spotify.com/intl-es" target="_blank" rel="noopener noreferrer">spotify</a>
         <section><h2>Contactos</h2></section>
         
 
     </footer>
         <script src="./assets/js/spotify.js"></script>
         <script src="./assets/js/player.js"></script>
+        <script src="./assets/js/noticias.js"></script>
 </body>
 
 </html>
